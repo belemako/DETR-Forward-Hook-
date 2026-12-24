@@ -1,9 +1,6 @@
-# DETR Forward Hook — Option 1B
+# DETR moved object detection (Forward Hook)
 
-This project implements Option 1B of the DETR moved-object detection task:
-using a forward hook to extract intermediate CNN features from DETR's backbone,
-computing a feature difference (B - A), and sending this difference into the
-transformer module only.
+This project implements of the DETR moved-object detection using a forward hook to extract intermediate CNN features from DETR's backbone, computing a feature difference (B - A), and sending this difference into the transformer module only.
 
 ## Pipeline
 1. Extract features for each image using DETR’s ResNet backbone via forward hook.
